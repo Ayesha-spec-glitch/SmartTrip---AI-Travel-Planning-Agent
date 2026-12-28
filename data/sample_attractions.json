@@ -1,0 +1,25 @@
+{
+  "note": "Optional example structure for future curated destination data. Live attraction lookup currently uses OpenStreetMap Overpass.",
+  "attractions": [
+    {
+      "name": "Faisal Mosque",
+      "destination": "Islamabad, Pakistan",
+      "category": "sightseeing"
+    },
+    {
+      "name": "Margalla Hills National Park",
+      "destination": "Islamabad, Pakistan",
+      "category": "nature"
+    },
+    {
+      "name": "Lahore Fort",
+      "destination": "Lahore, Pakistan",
+      "category": "history"
+    },
+    {
+      "name": "Shangrila Resort",
+      "destination": "Skardu, Pakistan",
+      "category": "nature"
+    }
+  ]
+}

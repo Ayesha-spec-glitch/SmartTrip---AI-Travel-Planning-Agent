@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartTrip — AI Travel Planner</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">✦</span> SmartTrip</a>
+    <div class="top-right"><span class="status-dot"></span><span>AI travel planner</span></div>
+  </header>
+
+  <main class="layout">
+    <section class="hero">
+      <div class="eyebrow">YOUR PERSONAL AI TRAVEL AGENT</div>
+      <h1>Less planning.<br><span>More discovering.</span></h1>
+      <p>Tell SmartTrip where you want to go. It can research attractions, check weather, build an itinerary and help keep your trip within budget.</p>
+      <div class="hero-tags"><span>✦ Pakistan + worldwide</span><span>⌁ Smart itineraries</span><span>◈ Budget-aware</span></div>
+    </section>
+
+    <section class="planner-card">
+      <div class="card-heading">
+        <div><div class="eyebrow">PLAN A TRIP</div><h2>Where shall we go?</h2></div>
+        <button id="newChat" class="ghost-button" type="button">＋ New chat</button>
+      </div>
+      <div class="quick-grid">
+        <button class="suggestion" data-prompt="Plan a 3-day trip to Islamabad, Pakistan for two people. My budget is PKR 30,000. I enjoy nature, food and sightseeing.">🏞️ Islamabad weekend</button>
+        <button class="suggestion" data-prompt="Plan a 5-day trip to Istanbul, Türkiye. I enjoy history, architecture and local food. Give rough budget estimates in USD.">🏛️ Istanbul culture trip</button>
+        <button class="suggestion" data-prompt="Help me plan a 4-day trip to Hunza, Pakistan. I like mountain views and relaxed sightseeing. Ask me for any missing details.">⛰️ Hunza escape</button>
+      </div>
+
+      <div id="chat" class="chat" aria-live="polite">
+        <div class="welcome-message">
+          <div class="bot-avatar">✦</div>
+          <div class="bubble"><strong>Hi, I'm SmartTrip.</strong><br>Share your destination, dates or duration, budget and interests. You can also ask me to change a plan later.</div>
+        </div>
+      </div>
+
+      <form id="chatForm" class="composer">
+        <textarea id="message" rows="2" placeholder="Example: Plan 4 days in Lahore for PKR 25,000. I love history and food..." required></textarea>
+        <div class="composer-bottom"><span>Enter to send · Shift + Enter for a new line</span><button id="sendButton" type="submit">Plan my trip <span>➜</span></button></div>
+      </form>
+      <div id="notice" class="notice">SmartTrip provides planning estimates, not confirmed bookings or live prices.</div>
+    </section>
+    <footer>Built with Python · LangGraph · Gemini · OpenStreetMap · Open-Meteo</footer>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
